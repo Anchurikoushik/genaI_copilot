@@ -1,0 +1,7 @@
+langchain-core>=1.9.4,<2
+langchain-openai>=1.8,<2
+langchain-text-splitters>=1.2,<2
+streamlit>=1.45,<2
+python-dotenv>=1.0,<2
+pypdf>=5,<8
+numpy>=1.26,<3
